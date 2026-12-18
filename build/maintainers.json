@@ -3611,6 +3611,9 @@
   "/eurogamer/:category?": [
     "mcdp-adk"
   ],
+  "/europa/ercc/maps": [
+    "TonyRL"
+  ],
   "/europapress/:category?": [
     "nczitzk"
   ],
@@ -8853,6 +8856,9 @@
   ],
   "/pinterest/user/:username/:type?": [
     "TonyRL"
+  ],
+  "/pitchfork/": [
+    "ashi-koki"
   ],
   "/pixabay/search/:q/:order?": [
     "TonyRL"

@@ -50271,6 +50271,35 @@ export default {
     "url": "www.eurogamer.net",
     "lang": "en"
   },
+  "europa": {
+    "routes": {
+      "/ercc/maps": {
+        "path": "/ercc/maps",
+        "categories": [
+          "forecast"
+        ],
+        "example": "/europa/ercc/maps",
+        "radar": [
+          {
+            "source": [
+              "erccportal.jrc.ec.europa.eu/ECHO-Products/Maps"
+            ]
+          }
+        ],
+        "name": "ERCC Maps",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "erccportal.jrc.ec.europa.eu/ECHO-Products/Maps",
+        "location": "ercc-maps.ts",
+        "module": () => import('@/routes/europa/ercc-maps.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "European Union",
+    "url": "europa.eu",
+    "lang": "en"
+  },
   "europapress": {
     "routes": {
       "/:category?": {
@@ -124181,6 +124210,46 @@ export default {
     "apiRoutes": {},
     "name": "Pinterest",
     "url": "www.pinterest.com",
+    "lang": "en"
+  },
+  "pitchfork": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/pitchfork",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "pitchfork.com"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "Latest",
+        "maintainers": [
+          "ashi-koki"
+        ],
+        "url": "pitchfork.com",
+        "description": "The latest Pitchfork articles, including news, album reviews, features, and lists, with the full article text and images.",
+        "location": "index.ts",
+        "module": () => import('@/routes/pitchfork/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Pitchfork",
+    "url": "pitchfork.com",
     "lang": "en"
   },
   "pixabay": {
